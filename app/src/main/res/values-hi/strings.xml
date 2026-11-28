@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hindi. First-draft translation: have a native speaker review it before release. -->
+<resources>
+    <string name="tagline">भरोसा करने से पहले परखें</string>
+    <string name="input_hint">यहाँ संदेश या लिंक पेस्ट करें</string>
+    <string name="action_paste">पेस्ट करें</string>
+    <string name="action_check">जाँचें</string>
+    <string name="action_clear">मिटाएँ</string>
+
+    <string name="risk_high_title">ठगी की आशंका बहुत ज़्यादा</string>
+    <string name="risk_high_body">लिंक पर क्लिक न करें, OTP या PIN किसी को न बताएँ और कोई भुगतान न करें।</string>
+    <string name="risk_medium_title">सावधान रहें</string>
+    <string name="risk_medium_body">कुछ बातें संदिग्ध लग रही हैं। कुछ भी करने से पहले भेजने वाले से आधिकारिक नंबर पर पूछ लें।</string>
+    <string name="risk_low_title">कोई ख़तरे का संकेत नहीं मिला</string>
+    <string name="risk_low_body">हमें ठगी के आम संकेत नहीं मिले। यह कोई गारंटी नहीं है, इसलिए सतर्क रहें।</string>
+    <string name="reasons_title">हम ऐसा क्यों मानते हैं</string>
+
+    <string name="report_title">शिकायत करें</string>
+    <string name="report_chakshu">संचार साथी (चक्षु) पर रिपोर्ट करें</string>
+    <string name="report_lost_money">पैसे कट गए? अभी 1930 पर कॉल करें</string>
+    <string name="report_cybercrime">cybercrime.gov.in खोलें</string>
+
+    <string name="privacy_note">जाँच आपके फ़ोन पर ही होती है। आपका संदेश न सहेजा जाता है, न अपलोड होता है।</string>
+
+    <string name="signal_urgency">यह आप पर तुरंत कदम उठाने का दबाव डालता है।</string>
+    <string name="signal_kyc_update">यह KYC, PAN या आधार अपडेट/वेरिफाई करने को कहता है। बैंक ऐसा लिंक भेजकर नहीं करवाते।</string>
+    <string name="signal_prize_reward">यह ऐसे इनाम, लॉटरी या रिवॉर्ड का वादा करता है जिसकी आपने माँग नहीं की।</string>
+    <string name="signal_asks_credentials">यह OTP, PIN, CVV या पासवर्ड बताने को कहता है। ये किसी को भी न बताएँ।</string>
+    <string name="signal_upi_pin_to_receive">पैसे पाने के लिए UPI PIN की ज़रूरत कभी नहीं पड़ती।</string>
+    <string name="signal_apk_install">यह APK फ़ाइल इंस्टॉल करने को कहता है। ऐप सिर्फ़ Google Play से ही इंस्टॉल करें।</string>
+    <string name="signal_remote_access_app">यह AnyDesk जैसा रिमोट-एक्सेस ऐप इंस्टॉल करने को कहता है। ठग इनसे आपका फ़ोन अपने कब्ज़े में ले लेते हैं।</string>
+    <string name="signal_authority_threat">यह पुलिस, कस्टम या किसी अधिकारी का नाम लेकर कानूनी कार्रवाई की धमकी देता है।</string>
+    <string name="signal_digital_arrest">"डिजिटल अरेस्ट" जैसी कोई चीज़ होती ही नहीं। कोई एजेंसी कॉल या वीडियो कॉल पर किसी को गिरफ़्तार नहीं करती।</string>
+    <string name="signal_upfront_fee">यह पैसे या पार्सल देने से पहले फ़ीस माँगता है।</string>
+    <string name="signal_job_task_scam">यह टेलीग्राम या व्हाट्सएप टास्क से आसान ऑनलाइन कमाई का लालच देता है।</string>
+    <string name="signal_delivery_pretext">यह पार्सल या डिलीवरी की किसी समस्या को बहाना बनाता है।</string>
+    <string name="signal_lookalike_domain">यह लिंक किसी मशहूर ब्रांड की नकल करता है, पर उसकी असली वेबसाइट नहीं है।</string>
+    <string name="signal_shortened_link">यह लिंक छिपाता है कि वह असल में कहाँ ले जाएगा।</string>
+    <string name="signal_raw_ip_link">यह लिंक सामान्य वेबसाइट नहीं, बल्कि सीधे IP पते पर ले जाता है।</string>
+    <string name="signal_risky_tld">इस लिंक का अंत ऐसे वेब पते जैसा है जो अक्सर ठगी में दिखता है।</string>
+    <string name="signal_punycode_link">यह लिंक असली साइट जैसे दिखने वाले अक्षरों से नकल करता है।</string>
+    <string name="signal_sender_mismatch">एक आम मोबाइल नंबर खुद को बैंक या सरकारी संस्था बता रहा है।</string>
+    <string name="signal_multiple_red_flags">कई अलग-अलग ख़तरे के संकेत एक साथ दिख रहे हैं।</string>
+</resources>

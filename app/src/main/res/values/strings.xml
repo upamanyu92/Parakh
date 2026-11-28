@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Parakh</string>
+    <string name="tagline">Check before you trust</string>
+    <string name="input_hint">Paste a message or link here</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_check">Check</string>
+    <string name="action_clear">Clear</string>
+
+    <string name="risk_high_title">Likely a scam</string>
+    <string name="risk_high_body">Do not click links, share OTPs or PINs, or pay anything.</string>
+    <string name="risk_medium_title">Be careful</string>
+    <string name="risk_medium_body">Some things look suspicious. Check with the sender using an official number before you act.</string>
+    <string name="risk_low_title">No red flags found</string>
+    <string name="risk_low_body">We did not find common scam signs. This is not a guarantee, so stay alert.</string>
+    <string name="reasons_title">Why we think so</string>
+
+    <string name="report_title">Report it</string>
+    <string name="report_chakshu">Report on Sanchar Saathi (Chakshu)</string>
+    <string name="report_lost_money">Lost money? Call 1930 now</string>
+    <string name="report_cybercrime">Open cybercrime.gov.in</string>
+
+    <string name="privacy_note">Checked on your phone. Your message is not saved or uploaded.</string>
+
+    <string name="signal_urgency">It pressures you to act immediately.</string>
+    <string name="signal_kyc_update">It asks you to update or verify KYC, PAN or Aadhaar. Banks do not do this through links.</string>
+    <string name="signal_prize_reward">It promises a prize, lottery or reward you did not ask for.</string>
+    <string name="signal_asks_credentials">It asks you to share an OTP, PIN, CVV or password. Never share these with anyone.</string>
+    <string name="signal_upi_pin_to_receive">You never need a UPI PIN to receive money.</string>
+    <string name="signal_apk_install">It asks you to install an APK file. Install apps only from Google Play.</string>
+    <string name="signal_remote_access_app">It asks you to install a remote-access app such as AnyDesk. Scammers use these to take over your phone.</string>
+    <string name="signal_authority_threat">It claims to be police, customs or another authority and threatens legal action.</string>
+    <string name="signal_digital_arrest">"Digital arrest" does not exist. No agency arrests anyone over a call or video call.</string>
+    <string name="signal_upfront_fee">It asks for a fee before you receive money or a parcel.</string>
+    <string name="signal_job_task_scam">It offers easy online earnings through Telegram or WhatsApp tasks.</string>
+    <string name="signal_delivery_pretext">It uses a parcel or delivery problem as a reason to act.</string>
+    <string name="signal_lookalike_domain">The link imitates a well-known brand but is not its real website.</string>
+    <string name="signal_shortened_link">The link hides where it really goes.</string>
+    <string name="signal_raw_ip_link">The link points to a raw IP address, not a normal website.</string>
+    <string name="signal_risky_tld">The link uses a web address ending often seen in scams.</string>
+    <string name="signal_punycode_link">The link uses look-alike characters to imitate a real site.</string>
+    <string name="signal_sender_mismatch">An ordinary mobile number is claiming to be a bank or government body.</string>
+    <string name="signal_multiple_red_flags">Several different warning signs appear together.</string>
+</resources>
