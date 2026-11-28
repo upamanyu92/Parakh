@@ -1,7 +1,22 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
 }
+
+// Release signing. Secrets never live in git: they come from keystore.properties (git-ignored,
+// see keystore.properties.example) or, in CI, from PARAKH_* environment variables.
+// With neither present the release build still works but is unsigned, so contributors and CI
+// without secrets can build it. Google Play re-signs with its own key (Play App Signing);
+// this is only the *upload* key.
+val keystoreProperties = Properties().apply {
+    val file = rootProject.file("keystore.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
+}
+
+fun signingValue(property: String, env: String): String? =
+    keystoreProperties.getProperty(property) ?: System.getenv(env)
 
 android {
     // applicationId is permanent once published to Google Play. Confirm it before the first upload.
@@ -22,8 +37,23 @@ android {
         versionName = "0.1.0"
     }
 
+    val releaseStoreFile = signingValue("storeFile", "PARAKH_STORE_FILE")
+    if (releaseStoreFile != null) {
+        signingConfigs {
+            create("release") {
+                storeFile = rootProject.file(releaseStoreFile)
+                storePassword = signingValue("storePassword", "PARAKH_STORE_PASSWORD")
+                keyAlias = signingValue("keyAlias", "PARAKH_KEY_ALIAS")
+                keyPassword = signingValue("keyPassword", "PARAKH_KEY_PASSWORD")
+            }
+        }
+    } else {
+        logger.warn("Parakh: no signing config found; release builds will be unsigned (see keystore.properties.example).")
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
