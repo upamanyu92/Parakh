@@ -20,7 +20,7 @@
     <string name="report_lost_money">पैसे कट गए? अभी 1930 पर कॉल करें</string>
     <string name="report_cybercrime">cybercrime.gov.in खोलें</string>
 
-    <string name="privacy_note">जाँच आपके फ़ोन पर ही होती है। आपका संदेश न सहेजा जाता है, न अपलोड होता है।</string>
+    <string name="privacy_note">जाँच आपके फ़ोन पर ही होती है। आपके संदेश और स्क्रीनशॉट न सहेजे जाते हैं, न अपलोड होते हैं।</string>
 
     <string name="signal_urgency">यह आप पर तुरंत कदम उठाने का दबाव डालता है।</string>
     <string name="signal_kyc_update">यह KYC, PAN या आधार अपडेट/वेरिफाई करने को कहता है। बैंक ऐसा लिंक भेजकर नहीं करवाते।</string>
@@ -41,4 +41,30 @@
     <string name="signal_punycode_link">यह लिंक असली साइट जैसे दिखने वाले अक्षरों से नकल करता है।</string>
     <string name="signal_sender_mismatch">एक आम मोबाइल नंबर खुद को बैंक या सरकारी संस्था बता रहा है।</string>
     <string name="signal_multiple_red_flags">कई अलग-अलग ख़तरे के संकेत एक साथ दिख रहे हैं।</string>
+
+    <string name="action_screenshot">स्क्रीनशॉट</string>
+    <string name="reading_image">आपकी तस्वीर का टेक्स्ट पढ़ा जा रहा है…</string>
+    <string name="notice_no_text">इस तस्वीर में कोई टेक्स्ट नहीं मिला। कृपया ज़्यादा साफ़ स्क्रीनशॉट आज़माएँ।</string>
+    <string name="notice_unreadable">हम यह तस्वीर खोल नहीं पाए।</string>
+
+    <plurals name="free_checks_left">
+        <item quantity="one">आज %d मुफ़्त जाँच बची है</item>
+        <item quantity="other">आज %d मुफ़्त जाँचें बची हैं</item>
+    </plurals>
+    <string name="action_go_unlimited">असीमित जाँच पाएँ</string>
+    <string name="plus_active">Parakh Plus चालू है। धन्यवाद!</string>
+
+    <string name="paywall_title">Parakh Plus</string>
+    <string name="paywall_body">हर दिन जितने चाहें उतने संदेश और स्क्रीनशॉट जाँचें।</string>
+    <string name="paywall_limit_reached">आज की मुफ़्त जाँचें पूरी हो गईं। वे कल फिर मिलेंगी, या Plus लेकर असीमित जाँच करें।</string>
+    <string name="price_per_week">%1$s / सप्ताह</string>
+    <string name="price_per_month">%1$s / माह</string>
+    <string name="price_per_year">%1$s / वर्ष</string>
+    <string name="billing_loading">प्लान लोड हो रहे हैं…</string>
+    <string name="billing_unavailable">इस फ़ोन पर सब्सक्रिप्शन उपलब्ध नहीं है। मुफ़्त जाँच फिर भी काम करेगी।</string>
+    <string name="billing_pending">आपका भुगतान लंबित है। पूरा होते ही Plus चालू हो जाएगा।</string>
+    <string name="billing_failed">खरीद पूरी नहीं हो सकी। कृपया दोबारा कोशिश करें।</string>
+    <string name="action_restore">खरीद बहाल करें</string>
+    <string name="action_not_now">अभी नहीं</string>
+    <string name="billing_terms">जब तक आप Google Play में रद्द नहीं करते, यह अपने आप नवीनीकृत होता रहता है। आप कभी भी रद्द कर सकते हैं।</string>
 </resources>

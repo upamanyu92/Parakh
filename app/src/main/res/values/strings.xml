@@ -20,7 +20,7 @@
     <string name="report_lost_money">Lost money? Call 1930 now</string>
     <string name="report_cybercrime">Open cybercrime.gov.in</string>
 
-    <string name="privacy_note">Checked on your phone. Your message is not saved or uploaded.</string>
+    <string name="privacy_note">Checked on your phone. Your messages and screenshots are never saved or uploaded.</string>
 
     <string name="signal_urgency">It pressures you to act immediately.</string>
     <string name="signal_kyc_update">It asks you to update or verify KYC, PAN or Aadhaar. Banks do not do this through links.</string>
@@ -41,4 +41,30 @@
     <string name="signal_punycode_link">The link uses look-alike characters to imitate a real site.</string>
     <string name="signal_sender_mismatch">An ordinary mobile number is claiming to be a bank or government body.</string>
     <string name="signal_multiple_red_flags">Several different warning signs appear together.</string>
+
+    <string name="action_screenshot">Screenshot</string>
+    <string name="reading_image">Reading the text in your image…</string>
+    <string name="notice_no_text">We could not find any text in that image. Try a clearer screenshot.</string>
+    <string name="notice_unreadable">We could not open that image.</string>
+
+    <plurals name="free_checks_left">
+        <item quantity="one">%d free check left today</item>
+        <item quantity="other">%d free checks left today</item>
+    </plurals>
+    <string name="action_go_unlimited">Go unlimited</string>
+    <string name="plus_active">Parakh Plus is active. Thank you!</string>
+
+    <string name="paywall_title">Parakh Plus</string>
+    <string name="paywall_body">Check as many messages and screenshots as you like, every day.</string>
+    <string name="paywall_limit_reached">You have used your free checks for today. They come back tomorrow, or go unlimited with Plus.</string>
+    <string name="price_per_week">%1$s / week</string>
+    <string name="price_per_month">%1$s / month</string>
+    <string name="price_per_year">%1$s / year</string>
+    <string name="billing_loading">Loading plans…</string>
+    <string name="billing_unavailable">Subscriptions are not available on this device. Free checks still work.</string>
+    <string name="billing_pending">Your payment is pending. Plus turns on as soon as it completes.</string>
+    <string name="billing_failed">The purchase could not be completed. Please try again.</string>
+    <string name="action_restore">Restore purchase</string>
+    <string name="action_not_now">Not now</string>
+    <string name="billing_terms">Renews automatically until you cancel in Google Play. You can cancel at any time.</string>
 </resources>

@@ -56,6 +56,12 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.core.ktx)
 
+    // Subscriptions (Google Play) and on-device text recognition for screenshots.
+    // Both ML Kit models are bundled, so OCR works offline and no image ever leaves the phone.
+    implementation(libs.play.billing.ktx)
+    implementation(libs.mlkit.text.recognition)
+    implementation(libs.mlkit.text.recognition.devanagari)
+
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit4)

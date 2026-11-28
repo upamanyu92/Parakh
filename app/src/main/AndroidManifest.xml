@@ -1,16 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
 
     <!--
-        Deliberately NO SMS permission and NO INTERNET permission yet.
+        Deliberately NO SMS permission and NO INTERNET permission.
+        (Google Play Billing adds only com.android.vending.BILLING, via the library manifest; talking to
+        Google Play does not need our own INTERNET permission. See docs/BILLING.md.)
         - READ_SMS is a restricted Google Play permission. It is added in a later release, behind
           a feature flag, only after the Play permissions declaration is approved
           (see docs/ROADMAP.md, "SMS decision"). The app must work fully without it.
-        - INTERNET arrives with the first server feature (consented deep check).
+        - INTERNET arrives with the first server feature (consented deep check or purchase verification).
         Least privilege is also the product promise: "checked on your phone".
     -->
 
+    <!--
+        ML Kit (screenshot text recognition) pulls in Google's telemetry transport, which asks for
+        INTERNET and ACCESS_NETWORK_STATE. Recognition itself runs fully on the device and needs
+        neither, so they are removed to keep the promise that nothing leaves the phone.
+        scripts/check-permissions.sh fails the build if anything else sneaks in.
+        When the first real server feature needs INTERNET, revisit this (see docs/BILLING.md and
+        docs/ARCHITECTURE.md): the permission would also reach ML Kit's telemetry.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
     <application
+        android:name=".ParakhApp"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -35,6 +50,13 @@
                 <action android:name="android.intent.action.SEND" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:mimeType="text/plain" />
+            </intent-filter>
+
+            <!-- Share a screenshot or photo; its text is read on the phone and never uploaded. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
             </intent-filter>
 
             <!-- Select text in any app, then choose "Parakh" in the selection menu. -->

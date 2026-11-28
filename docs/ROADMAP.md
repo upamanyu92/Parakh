@@ -11,9 +11,9 @@ Market: India first (Hindi + English, then regional languages). Android first.
 
 ## Phase 1: Android MVP (weeks 3-11)  <- the skeleton is the start of this
 - Done in the skeleton: paste, share target, "process text", on-device verdict, English + Hindi, report links (Chakshu, 1930, cybercrime.gov.in).
-- Add: screenshot/photo check (on-device text recognition feeding the same engine).
+- Done (needs device testing): screenshot/photo check with on-device text recognition feeding the same engine.
 - Add: first-run onboarding, accessibility pass, Hindi review by a native speaker.
-- Add: free tier + paid plan via Google Play Billing (UPI AutoPay is supported there), server-verified entitlements.
+- Done (not tested end to end): free daily limit + Plus subscription via Google Play Billing (UPI AutoPay is handled by Play). Remaining: Play Console setup and a real test purchase, Terms/Privacy links on the paywall, server-verified entitlements (see docs/BILLING.md).
 - Add: crash reporting with message text scrubbed.
 - Release signing with Play App Signing, internal testing track, staged rollout.
 
