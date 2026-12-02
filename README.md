@@ -49,4 +49,4 @@ curl -s localhost:8080/v1/classify -H 'content-type: application/json' \
 - Replace the placeholder launcher icon (`app/src/main/res/drawable/ic_launcher_foreground.xml`).
 - Have a native speaker review `values-hi/strings.xml`.
 - Check the name "Parakh" for conflicts (Play Store, trademark registry, domains) before investing in branding.
-- Set up release signing (use Play App Signing). Never commit keystores; `.gitignore` already blocks them.
+- Set up release signing (use Play App Signing). Never commit keystores; `.gitignore` already blocks them. The *Release bundle (Google Play)* workflow builds and signs the bundle once the four secrets are set; see [docs/RELEASE.md](docs/RELEASE.md).

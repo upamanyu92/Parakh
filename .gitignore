@@ -25,3 +25,4 @@ keystore.properties
 captures/
 .externalNativeBuild/
 .cxx/
+*.jks.b64
