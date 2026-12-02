@@ -33,7 +33,8 @@ android {
         applicationId = "app.parakh"
         minSdk = 35
         targetSdk = 37
-        versionCode = 1
+        // Bump for every Play upload, or pass -PversionCode=N (the Release bundle workflow does).
+        versionCode = providers.gradleProperty("versionCode").map(String::toInt).getOrElse(1)
         versionName = "0.1.0"
     }
 
